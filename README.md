@@ -42,5 +42,4 @@ A lightweight, terminal-based alarm clock script written in Bash. This tool is p
     *   Press `d` and **Enter** to dismiss the alarm and exit.
 
 ## Output
-
-
+ ![screenshot](./screenshot/image.png)
